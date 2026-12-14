@@ -1,12 +1,45 @@
 {
+  "intro": "Hi, I'm Jack",
+  "role": "Senior Software Engineer - Front End",
+  "hero": {
+    "waveLabel": "Wave hello",
+    "scrollToAbout": "Scroll to About section"
+  },
+  "localeSwitcher": {
+    "changeLanguage": "Change language",
+    "availableLanguages": "Available languages"
+  },
+  "social": {
+    "navLabel": "Social links"
+  },
   "about": {
     "title": "About me",
-    "main": "Hi, I'm Jack and I am a full stack web developer currently at Rakuten in Tokyo as a UI/UX developer,  working on the frontend of the <a href='https://gora.golf.rakuten.co.jp/'> Rakuten GORA</a> site. I began my role in October 2022 and am thrilled to have the chance to fulfill my dream of living in Japan while also progressing my career toward a focus on frontend development.<br><br>Previously for almost 4 years, I was working at IBM in London as part of the <a href='https://ibm-cio-london.github.io/studio-hiring/'>CIO sub domain</a> working on <a href='https://www.ibm.com/partnerworld/public'>PartnerWorld</a>; This is IBM's largest microsite with tens of thousands of pages and users, with mixes of legacy and brand new code bases. By the time I left, I had been leading a project for over a year and mentoring juniors. I am very happy with my time at IBM, the experiences I gained, and the wonderful people I met there.<br><br>Before that, I was a full stack developer with <a href='https://kn-i.com'>Knownow Information ltd</a> for almost 3 years, where I got work on projects such as <a href='https://consentua.com/'>Consentua</a> and <a href='https://entelligently.com/'>entelligently.</a><br><br>I graduated from The University of Portsmouth in 2018, with a Bachelor's of Science Degree in <a href='http://psd.docstore.port.ac.uk/C2187S.pdf'>Computer Science - Web Technologies</a> where I gained the skills I use today in my profession; during this time I also worked at KnowNow initally in a summer project, then as part time position into my third year of university.",
-    "tech": "Here are some of the technologies I am experienced with:"
+    "main": "Hi, I'm Jack and I'm a Senior Software Engineer (Front End) at <a href='https://kraken.tech'>Kraken</a> in Tokyo, Japan. I joined Octopus Energy Group in June 2024 working on Kraken's communication tools with React, TypeScript, and GraphQL, and was promoted to Senior Frontend Engineer in June 2025. Today I work on Kraken Flow, building and improving the user experience of our workflow automation platform and leading major features from start to finish.<br><br>Before Kraken, I worked at Rakuten in Tokyo as a UI/UX developer on the frontend of the <a href='https://gora.golf.rakuten.co.jp/'>Rakuten GORA</a> site, starting in October 2022 when I moved to Japan to focus on frontend development.<br><br>Previously for almost 4 years, I was working at IBM in London as part of the <a href='https://ibm-cio-london.github.io/studio-hiring/'>CIO sub domain</a> working on <a href='https://www.ibm.com/partnerworld/public'>PartnerWorld</a>; This is IBM's largest microsite with tens of thousands of pages and users, with mixes of legacy and brand new code bases. By the time I left, I had been leading a project for over a year and mentoring juniors. I am very happy with my time at IBM, the experiences I gained, and the wonderful people I met there.<br><br>Before that, I was a full stack developer with <a href='https://kn-i.com'>Knownow Information ltd</a> for almost 3 years, where I got work on projects such as <a href='https://consentua.com/'>Consentua</a> and <a href='https://entelligently.com/'>entelligently.</a><br><br>I graduated from The University of Portsmouth in 2018, with a Bachelor's of Science Degree in <a href='http://psd.docstore.port.ac.uk/C2187S.pdf'>Computer Science - Web Technologies</a> where I gained the skills I use today in my profession; during this time I also worked at KnowNow initally in a summer project, then as part time position into my third year of university.",
+    "tech": "Here are some of the technologies I am experienced with:",
+    "skills": [
+      "Proficient in HTML5, CSS, JS, and ES6 for building websites.",
+      "Experience with VueJS, React, and TypeScript for building single-page applications.",
+      "Familiarity with NuxtJS for server-side rendering.",
+      "Committed to delivering accessible and inclusive code to ensure that websites are usable for all users.",
+      "Knowledge of Git and CI services such as Travis and Jenkins.",
+      "Familiar with webpack and experience with REST and GraphQL APIs.",
+      "Strong understanding of NodeJS, serverless lambda functions, and database management.",
+      "Experience with Jest and Cypress for testing and debugging.",
+      "Familiarity with Jamstack using Gridsome and Jekyll.",
+      "Knowledge of cloud platforms like IBM Cloud, Google Cloud Platform, and Azure.",
+      "Proficient with design software like Figma, Sketch, and Photoshop."
+    ]
   },
-  "intro": "Hi, I'm Jack",
   "projects": {
-    "title": "Projects"
+    "title": "Projects",
+    "technologiesLabel": "Technologies used"
   },
-  "role": "Full Stack Developer"
+  "footer": {
+    "source": "Source on GitHub"
+  },
+  "notFound": {
+    "title": "404 - Page not found :(",
+    "description": "The page you are looking for does not exist.",
+    "goHome": "Go home"
+  }
 }

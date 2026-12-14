@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jack Mason Dev</title>
+    <meta name="description" content="Jack Mason's personal site." />
+    <meta name="theme-color" content="#8b3ffc" />
+    <link rel="icon" type="image/png" href="/images/icons/icon-512x512.png" />
+    <link rel="apple-touch-icon" href="/images/icons/icon-192x192.png" />
+    <link rel="manifest" href="/manifest.json" />
+
+    <!-- Social media meta tags -->
+    <meta property="og:title" content="Jack Mason Dev" />
+    <meta property="og:description" content="Jack Mason's personal site." />
+    <meta property="og:image" content="https://jack-mason.dev/images/jack-mason-dev.jpg" />
+    <meta property="og:url" content="https://jack-mason.dev/" />
+    <meta property="og:site_name" content="Jack Mason Dev" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image:alt" content="Jack Mason Dev personal website." />
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <link rel="preconnect" href="https://www.googletagmanager.com" />
+    <link rel="preconnect" href="https://www.google-analytics.com" />
+    <link rel="preconnect" href="https://stats.g.doubleclick.net" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-74260509-2"></script>
+    <script>
+      window.dataLayer = window.dataLayer || []
+      function gtag() {
+        dataLayer.push(arguments)
+      }
+      gtag('js', new Date())
+      gtag('config', 'UA-74260509-2')
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

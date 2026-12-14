@@ -1,12 +1,72 @@
 {
-    "about": {
-        "title": "私について",
-        "main": "Hi, I'm Jack and I am a full stack web developer currently at Rakuten in Tokyo as a UI/UX developer,  working on the frontend of the <a href='https://gora.golf.rakuten.co.jp/'> Rakuten GORA</a> site. I began my role in October 2022 and am thrilled to have the chance to fulfill my dream of living in Japan while also progressing my career toward a focus on frontend development.<br><br>Previously for almost 4 years, I was working at IBM in London as part of the <a href='https://ibm-cio-london.github.io/studio-hiring/'>CIO sub domain</a> working on <a href='https://www.ibm.com/partnerworld/public'>PartnerWorld</a>; This is IBM's largest microsite with tens of thousands of pages and users, with mixes of legacy and brand new code bases. By the time I left, I had been leading a project for over a year and mentoring juniors. I am very happy with my time at IBM, the experiences I gained, and the wonderful people I met there.<br><br>Before that, I was a full stack developer with <a href='https://kn-i.com'>Knownow Information ltd</a> for almost 3 years, where I got work on projects such as <a href='https://consentua.com/'>Consentua</a> and <a href='https://entelligently.com/'>entelligently.</a><br><br>I graduated from The University of Portsmouth in 2018, with a Bachelor's of Science Degree in <a href='http://psd.docstore.port.ac.uk/C2187S.pdf'>Web Technologies</a> where I gained the skills I use today in my profession.",
-        "tech": "これが経験したテクノロジーのいくつかです："
-    },
-    "intro": "ジャックです",
-    "projects": {
-        "title": "プロジェクト"
-    },
-    "role": "フルスタックエンジニア"
+  "intro": "ジャックです",
+  "role": "シニアフロントエンドエンジニア",
+  "hero": {
+    "waveLabel": "手を振る",
+    "scrollToAbout": "自己紹介セクションへスクロール"
+  },
+  "localeSwitcher": {
+    "changeLanguage": "言語を切り替え",
+    "availableLanguages": "利用可能な言語"
+  },
+  "social": {
+    "navLabel": "SNSリンク"
+  },
+  "about": {
+    "title": "私について",
+    "main": "こんにちは、ジャックです。東京の <a href='https://kraken.tech'>Kraken</a> でシニアフロントエンドエンジニアとして働いています。2024年6月にオクトパスエナジーグループに入社し、React・TypeScript・GraphQL を使って Kraken のコミュニケーションツールの開発に携わった後、2025年6月にシニアフロントエンドエンジニアへ昇進しました。現在は Kraken Flow を担当し、ワークフロー自動化プラットフォームのユーザー体験の構築・改善や、主要機能の設計からリリースまでのリードを行っています。<br><br>Kraken の前は、2022年10月にフロントエンド開発に注力するため来日し、東京の楽天で UI/UX デベロッパーとして <a href='https://gora.golf.rakuten.co.jp/'>楽天GORA</a> のフロントエンド開発を担当していました。<br><br>それ以前はロンドンの IBM に約4年間在籍し、<a href='https://ibm-cio-london.github.io/studio-hiring/'>CIO サブドメイン</a> の一員として <a href='https://www.ibm.com/partnerworld/public'>PartnerWorld</a> の開発に携わりました。PartnerWorld は数万ページ・数万人のユーザーを抱える IBM 最大級のマイクロサイトで、レガシーなコードベースと最新のコードベースが混在していました。退職時には1年以上プロジェクトをリードし、ジュニアエンジニアのメンタリングも担当していました。IBM での経験や出会えた素晴らしい仲間にとても感謝しています。<br><br>その前は <a href='https://kn-i.com'>Knownow Information ltd</a> で約3年間フルスタックエンジニアとして勤務し、<a href='https://consentua.com/'>Consentua</a> や <a href='https://entelligently.com/'>entelligently</a> などのプロジェクトに携わりました。<br><br>2018年にポーツマス大学を卒業し、<a href='http://psd.docstore.port.ac.uk/C2187S.pdf'>Computer Science - Web Technologies</a> の理学士号を取得しました。在学中も夏期プロジェクトをきっかけに KnowNow で働き始め、大学3年次までパートタイムとして実務経験を積みました。",
+    "tech": "これまで経験してきた主な技術・スキルは以下の通りです：",
+    "skills": [
+      "HTML5、CSS、JavaScript、ES6 を用いた Web サイト構築。",
+      "Vue.js、React、TypeScript を用いたシングルページアプリケーション（SPA）の開発経験。",
+      "Nuxt.js を使ったサーバーサイドレンダリング（SSR）の経験。",
+      "すべてのユーザーにとって使いやすい、アクセシブルでインクルーシブなコードの実装。",
+      "Git および Travis・Jenkins などの CI サービスに関する知識。",
+      "webpack および REST・GraphQL API の開発・利用経験。",
+      "Node.js、サーバーレス Lambda 関数、データベース管理に関する深い理解。",
+      "Jest や Cypress を用いたテストおよびデバッグの経験。",
+      "Gridsome や Jekyll を用いた Jamstack 構築の経験。",
+      "IBM Cloud、Google Cloud Platform、Azure などのクラウドプラットフォームの知識。",
+      "Figma、Sketch、Photoshop などのデザインツールの使用経験。"
+    ]
+  },
+  "projects": {
+    "title": "プロジェクト",
+    "technologiesLabel": "使用技術",
+    "items": {
+      "6": {
+        "date": "2024年 - 現在",
+        "description": "東京にてシニアフロントエンドエンジニアとして Kraken Flow を担当。ワークフロー自動化プラットフォームの UX 構築・改善や、主要機能の立ち上げからリリースまでをリードしています。2024年6月にオクトパスエナジーグループの Software Engineer II として入社し、Kraken のコミュニケーションツール開発を経て2025年6月に昇進しました。"
+      },
+      "5": {
+        "date": "2023年 / 2024年",
+        "description": "楽天の GORA UI チーム在籍時、レッスン関連プロダクトの主要コントリビューターとして複数の大規模プロジェクトに携わり、ユーザーボイス（レビュー）機能の追加や SEO 改善などを担当しました。"
+      },
+      "4": {
+        "date": "2022年",
+        "description": "2021年8月から大規模なシステム移行プロジェクトのテクニカルプロジェクトリードを務め、PoC やアーキテクチャ設計から、チームおよびプロダクトオーナーと連携したステークホルダーへの納品まで一貫して主導しました。"
+      },
+      "3": {
+        "date": "2019年 / 2020年",
+        "description": "IBM のチームとともに立ち上げから約1年間取り組んだプロジェクトです。チーム全体での成果ではありますが、特にフロントエンド開発を中心に貢献しました。"
+      },
+      "2": {
+        "title": "Josūshi - 日本語の助数詞を学ぶ",
+        "date": "2020年",
+        "description": "日本語の助数詞を学ぶために制作した個人プロジェクトです。オフライン対応のインストール可能な PWA として、また Google Play ストアの Trusted Web Activity（TWA）としても公開しました。"
+      },
+      "1": {
+        "date": "2020年",
+        "description": "今まさにあなたがご覧になっているこの Web サイトです。気に入っていただけましたか？"
+      }
+    }
+  },
+  "footer": {
+    "source": "GitHub でソースを見る"
+  },
+  "notFound": {
+    "title": "404 - ページが見つかりません :(",
+    "description": "お探しのページは存在しません。",
+    "goHome": "ホームへ戻る"
+  }
 }
